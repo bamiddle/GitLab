@@ -1,0 +1,60 @@
+# =========================================================
+# macOS + Python + VS Code .gitignore
+# =========================================================
+
+# ---- macOS system files ----
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# ---- Python build & runtime files ----
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.env
+.env
+.venv/
+venv/
+env/
+Pipfile.lock
+poetry.lock
+
+# ---- Virtual environments ----
+/venv/
+/env/
+/.venv/
+
+# ---- IDE / Editor junk ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Logs & temp files ----
+*.log
+*.tmp
+*.bak
+
+# ---- Byte-compiled / cache directories ----
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---- Jupyter / Notebooks ----
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ---- OS Trash ----
+.Trash/
+.Spotlight-V100/
+.fseventsd/
+
+# ---- Misc ----
+*.coverage
+coverage.xml
+.pytest_cache/
+
+
